@@ -1,4 +1,3 @@
-Welcome to the Arcane-Engine wiki!
 
 Rendering Trello Board: https://trello.com/b/WzD2bYCD/arcane-engine
 
